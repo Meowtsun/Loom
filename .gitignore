@@ -1,14 +1,12 @@
-# A fast, small, safe, gradually typed embeddable scripting language derived from Lua
-#
-# https://github.com/luau-lang/luau
-# https://luau.org/
+# roblox exports
+*.rbxm
+*.rbxl
+*.rbxlx
 
-# Code coverage
-coverage.out
+# personal tools
+InitCLI.lua
+WallyCLI.lua
 
-# Profiling
-profile.out
-profile.svg
-
-# Time trace
-trace.json
+# documentation
+/docs/
+mkdocs.yml

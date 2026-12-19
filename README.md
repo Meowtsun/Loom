@@ -4,8 +4,6 @@ Loom is an immediate-reactive UI library for Roblox. Create instances with ordin
 
 ## Quick start
 
-Place the `Loom` ModuleScript from [Loom.rbxm](./Loom.rbxm) in `ReplicatedStorage`. Add a `ScreenGui` to `StarterGui` and put this `LocalScript` inside it.
-
 ```luau
 local Loom = require(game:GetService("ReplicatedStorage").Loom)
 

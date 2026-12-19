@@ -1,0 +1,11 @@
+[package]
+name = "meowtsun/loom"
+description = "An Immediate-Reactive UI library for Roblox"
+version = "0.1.1"
+authors = ["meowtsun"]
+
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+license = "MIT"
+
+[dependencies]

@@ -1,7 +1,7 @@
 [package]
 name = "meowtsun/loom"
 description = "An Immediate-Reactive UI library for Roblox"
-version = "0.1.1"
+version = "0.1.2"
 authors = ["meowtsun"]
 
 registry = "https://github.com/UpliftGames/wally-index"

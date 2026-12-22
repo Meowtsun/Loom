@@ -3,7 +3,7 @@ const Library = script.Parent
 const world = require(Library.world)
 
 
-local function use<A>(node: world.node<A>)
+local function use<A>(node: A)
 	world.assertScope()
 
 	local scope = world.getScope()

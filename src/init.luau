@@ -1,13 +1,23 @@
+const ContextActionService = game:GetService("ContextActionService")
+
+const computed = require(script.computed)
+const source = require(script.source)
+
+export type computed<A> = computed.computed<A>
+export type source<A> = source.source<A>
+export type scope = {any}
 
 return {
 
 	-- Reactive components --
-	computed = require(script.computed),
-	source = require(script.source),
+	computed = computed,
+	source = source,
 	effect = require(script.effect),
 	batch = require(script.batch),
 	spring = require(script.spring),
 	pulse = require(script.pulse),
+	push = require(script.push),
+	peek = require(script.peek),
 
 	-- Immediate components --
 	scope = require(script.scope),

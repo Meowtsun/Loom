@@ -1,7 +1,7 @@
-const ContextActionService = game:GetService("ContextActionService")
+local ContextActionService = game:GetService("ContextActionService")
 
-const computed = require(script.computed)
-const source = require(script.source)
+local computed = require(script.computed)
+local source = require(script.source)
 
 export type computed<A> = computed.computed<A>
 export type source<A> = source.source<A>
